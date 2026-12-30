@@ -1,0 +1,21 @@
+{
+  "slug": "zipline",
+  "name": "Zipline",
+  "url": "https://zipline.fast",
+  "pricingUrl": "https://zipline.fast/pricing",
+  "category": "ci-cd",
+  "description": "Linux runners for GitHub Actions jobs.",
+  "limits": [
+    "12,000 vCPU-minutes per month",
+    "500 GiB of Actions cache"
+  ],
+  "creditCardRequired": false,
+  "expires": "never",
+  "caveats": [
+    "Counted per vCPU: 12,000 is 6,000 minutes on the 2 vCPU runner and 1,500 on 8 vCPU",
+    "Linux x86-64 only, no macOS, Windows or Arm runners",
+    "Once the minutes are used up, jobs wait until a card is added"
+  ],
+  "lastVerified": "2026-12-28",
+  "verifiedBy": "shmuelhizmi"
+}
